@@ -1,0 +1,26 @@
+# Kharu
+
+> Kharu is a free Android screen time app. A friendly squirrel notices when time in an app you chose runs longer than usual and offers a gentle check-in instead of blocking. No ads, no account; activity stays on the phone. Currently in a Google Play closed beta for adults 18+ on Android 9 or later. No iPhone app.
+
+Key facts:
+- Platform: Android 9 or later. Not available on iPhone.
+- Price: free. No ads, no in-app purchases, no account.
+- Check-ins: when a visit to a chosen app runs longer than the person's usual; choices are "I'm done", "5 more min" or "On purpose". "Why this?" shows the numbers.
+- Features: daily free minutes per app with a heads-up; "Back already?" on quick reopen; quiet hour for chosen apps; open on purpose (2, 5, 15 minutes or just browsing); optional Hard mode pause that asks for a reason; acorns and a growing nest, gentle streak with a rest day.
+- Blocking: only in optional Hard mode. Ordinary check-ins can be answered or dismissed.
+- Privacy: reads which chosen app is on screen and for how long (usage access). Never reads screen content or messages. Activity stays on the phone. Optional beta summary is off by default.
+- Not medical advice; a self-reflection tool.
+
+## Pages
+- [Home](https://kharu.app/): what Kharu is, features, FAQ
+- [Join the beta](https://kharu.app/beta.html): how to install the Android closed test
+- [Privacy policy](https://kharu.app/privacy.html): what is read, stored and optionally shared
+- [Support](https://kharu.app/support.html): fixes for check-ins, permissions and battery settings
+
+## Guides
+- [How to stop doomscrolling on Android](https://kharu.app/guides/how-to-stop-doomscrolling-android/): Practical ways to stop doomscrolling on Android: name the apps, see your real numbers, set limits, add a pause, and get a check-in when a visit runs long.
+- [How to reduce screen time without blocking apps](https://kharu.app/guides/reduce-screen-time-without-blocking-apps/): Blocking apps often backfires. Learn gentle ways to reduce screen time on Android: intentional opens, check-ins, free minutes and small rewards for stopping.
+- [How to set app time limits on Android](https://kharu.app/guides/limit-instagram-youtube-time-android/): Step-by-step: set a time limit on Instagram, YouTube or TikTok on Android with Digital Wellbeing, the apps' own reminders, or a gentle free-minutes budget.
+- [How to stop scrolling at night](https://kharu.app/guides/stop-scrolling-at-night/): Late-night scrolling is the hardest to stop. Use Android bedtime mode, quiet hours for chosen apps and a simple wind-down plan to put the phone down.
+- [Digital Wellbeing alternative for Android](https://kharu.app/guides/digital-wellbeing-alternative/): What Android's Digital Wellbeing does well, where it falls short, and what to look for in a Digital Wellbeing alternative for reducing screen time.
+- [Screen time app not working on Samsung or other Android phones](https://kharu.app/guides/screen-time-app-not-working-samsung/): Reminders or check-ins stop on Samsung and other Android phones when battery settings put the app to sleep. Here is how to keep a screen time app running.
