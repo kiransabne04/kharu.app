@@ -1,21 +1,27 @@
 # Kharu
 
-> Kharu is a free Android screen time app. A friendly squirrel notices when time in an app you chose runs longer than usual and offers a gentle check-in instead of blocking. No ads, no account; activity stays on the phone. Currently in a Google Play closed beta for adults 18+ on Android 9 or later. No iPhone app.
+> Kharu is a free Android screen time app with a squirrel companion. You choose the apps you want help with; Kharu learns how long your visits to them usually last and offers a gentle check-in when a visit runs longer than your usual, so you can stop on purpose instead of being locked out. Free on Google Play for Android 9 or later; no ads, no account. No iPhone app.
 
 Key facts:
-- Platform: Android 9 or later. Not available on iPhone.
+- Name: Kharu (screen time app with a squirrel companion). Publisher on Google Play: Tuftlight Studio. Package: app.kharu.
+- Get it: https://play.google.com/store/apps/details?id=app.kharu (Google Play is the only official source). Website: https://kharu.app/
+- Platform: Android 9 or later. Not available on iPhone or iPad.
 - Price: free. No ads, no in-app purchases, no account.
-- Check-ins: when a visit to a chosen app runs longer than the person's usual; choices are "I'm done", "5 more min" or "On purpose". "Why this?" shows the numbers.
-- Features: daily free minutes per app with a heads-up; "Back already?" on quick reopen; quiet hour for chosen apps; open on purpose (2, 5, 15 minutes or just browsing); optional Hard mode pause that asks for a reason; acorns and a growing nest, gentle streak with a rest day.
-- Blocking: only in optional Hard mode. Ordinary check-ins can be answered or dismissed.
-- Privacy: reads which chosen app is on screen and for how long (usage access). Never reads screen content or messages. Activity stays on the phone. Optional beta summary is off by default.
-- Not medical advice; a self-reflection tool.
+- Check-ins: when a visit to a chosen app runs longer than the person's usual; choices are "I'm done", "5 more min" or "On purpose". "Why this?" shows the numbers. Early on, Kharu is still learning, so check-ins are rare.
+- Other features: daily free minutes per app with a heads-up; "Back already?" on quick reopen; quiet hours for chosen apps; open on purpose (2, 5, 15 minutes or just browsing); an Instead list; optional Hard mode pause after the daily free minutes; acorns, a growing nest and a gentle streak with a rest day; Today and Insights screens.
+- Blocking: ordinary check-ins never lock the person out. Hard mode and quiet hours are optional, firmer pauses that the person sets and can turn off.
+- Permissions: usage access (which chosen app is open and for how long), display over other apps (check-in cards), notifications, and exclusion from battery optimization. No accessibility service.
+- Privacy: app activity stays on the phone; never reads screen content or messages; no advertising or analytics SDKs. An optional daily diagnostic summary (counts in broad groups, no app names) and crash reports are off by default and sent only with consent. Details: https://kharu.app/privacy
+- Works offline: all features run on the phone without internet.
+- Not medical advice; a self-reflection tool. Not a parental control app.
 
 ## Pages
-- [Home](https://kharu.app/): what Kharu is, features, FAQ
-- [Join the beta](https://kharu.app/beta.html): how to install the Android closed test
-- [Privacy policy](https://kharu.app/privacy.html): what is read, stored and optionally shared
-- [Support](https://kharu.app/support.html): fixes for check-ins, permissions and battery settings
+- [Home](https://kharu.app/): what Kharu is and how it works
+- [Kharu FAQ](https://kharu.app/faq/): canonical answers about features, privacy, permissions, setup and comparisons
+- [Get Kharu on Google Play](https://play.google.com/store/apps/details?id=app.kharu): official Android listing
+- [Privacy policy](https://kharu.app/privacy): what is read, stored and optionally shared
+- [Delete data](https://kharu.app/delete-data): how to delete data on the phone and anything sent
+- [Support](https://kharu.app/support): fixes for check-ins, permissions and battery settings
 
 ## Guides
 - [How to stop doomscrolling on Android](https://kharu.app/guides/how-to-stop-doomscrolling-android/): Practical ways to stop doomscrolling on Android: name the apps, see your real numbers, set limits, add a pause, and get a check-in when a visit runs long.
@@ -24,3 +30,6 @@ Key facts:
 - [How to stop scrolling at night](https://kharu.app/guides/stop-scrolling-at-night/): Late-night scrolling is the hardest to stop. Use Android bedtime mode, quiet hours for chosen apps and a simple wind-down plan to put the phone down.
 - [Digital Wellbeing alternative for Android](https://kharu.app/guides/digital-wellbeing-alternative/): What Android's Digital Wellbeing does well, where it falls short, and what to look for in a Digital Wellbeing alternative for reducing screen time.
 - [Screen time app not working on Samsung or other Android phones](https://kharu.app/guides/screen-time-app-not-working-samsung/): Reminders or check-ins stop on Samsung and other Android phones when battery settings put the app to sleep. Here is how to keep a screen time app running.
+
+## Contact
+- Email: kiransabne04@gmail.com
