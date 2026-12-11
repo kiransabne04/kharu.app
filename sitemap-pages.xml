@@ -1,13 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://kharu.app/</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://kharu.app/faq/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://kharu.app/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://kharu.app/faq/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://kharu.app/beta</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://kharu.app/support</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://kharu.app/privacy</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://kharu.app/delete-data</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://kharu.app/terms</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://kharu.app/features/app-limits</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://kharu.app/features/quiet-hours</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://kharu.app/features/hard-mode</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://kharu.app/features/app-limits</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://kharu.app/features/quiet-hours</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://kharu.app/features/hard-mode</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://kharu.app/features/screen-time-reminders</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://kharu.app/features/screen-time-insights</loc><lastmod>2026-12-11</lastmod></url>
 </urlset>
