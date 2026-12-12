@@ -112,6 +112,7 @@ test('FAQ markup matches visible Q&A and the app entity has truthful installatio
   const all = schema(home);
   const app = all.find((node) => types(node).includes('MobileApplication'));
   assert.equal(app.identifier, 'app.kharu');
+  assert.equal(app.alternateName, 'Kharu: Reduce Screen Time');
   assert.equal(app.installUrl, play);
   assert.equal(app.downloadUrl, play);
   assert.ok(home.includes(app.description));
