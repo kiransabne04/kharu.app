@@ -7,11 +7,11 @@ Key facts:
 - Get it: https://play.google.com/store/apps/details?id=app.kharu (Google Play is the only official source). Website: https://kharu.app/
 - Platform: Android 9 or later. Not available on iPhone or iPad.
 - Price: free. No ads, no in-app purchases, no account.
-- Check-ins: when a visit to a chosen app runs longer than the person's usual; choices are "I'm done", "5 more min" or "On purpose". "Why this?" shows the numbers. Ordinary personalised check-ins stay quiet for the first 24 hours and need enough recorded history. Kharu estimates visit duration and does not detect gestures or read screen contents.
-- Other features: daily free minutes per app with a heads-up; "Back already?" on quick reopen; quiet hours for chosen apps; open on purpose (2, 5, 15 minutes or just browsing); an Instead list; optional Hard mode pause after the daily free minutes; acorns, a growing nest and a gentle streak with a rest day; Today and Insights screens.
+- Check-ins: when an eligible visit to a selected Feed app runs longer than the person's usual; choices are "I'm done", "5 more min" or "On purpose". "Why this?" shows the numbers. Ordinary personalised check-ins stay quiet for the first 24 hours and need enough recorded history. Kharu estimates visit duration and does not detect gestures or read screen contents.
+- Other features: daily free minutes per app with a heads-up; "Back already?" on a quick return after a recorded stop; quiet hours for chosen apps; open on purpose (2, 5, 15 minutes or just browsing); an Instead list; optional Hard mode pause after the daily free minutes; acorns, a growing nest and a gentle streak with a rest day; Today and Insights screens.
 - Blocking: ordinary check-ins never lock the person out. Hard mode and quiet hours are optional, firmer pauses that the person sets and can turn off.
 - Permissions: usage access (which chosen app is open and for how long), display over other apps (check-in cards), notifications, and exclusion from battery optimization. No accessibility service.
-- Privacy: app activity stays on the phone; never reads screen content or messages; no advertising or analytics SDKs. An optional daily diagnostic summary (counts in broad groups, no app names) and crash reports are off by default and sent only with consent. Details: https://kharu.app/privacy
+- Privacy: detailed selected-app activity stays on the phone; Kharu does not read screen content or messages; no advertising or analytics SDKs. An optional daily diagnostic summary (counts in broad groups, no app names) and crash reports are off by default and sent only with consent. Details: https://kharu.app/privacy
 - Works offline: core monitoring, check-ins, insights, and limits are local. Google Play, web links, and optional uploads require connectivity.
 - Not medical advice; a self-reflection tool. Not a parental control app.
 
