@@ -6,3 +6,10 @@
 @media(min-width:800px){#screenshots .strip-controls{display:none}}
 
 .hero-facts{display:flex;flex-wrap:wrap;gap:.15rem 1.5rem;padding-inline-start:1.1rem}
+
+.hero h1{font-size:clamp(3rem,5vw,4.6rem)}
+.product-example{display:grid;grid-template-columns:minmax(0,1fr) minmax(160px,220px);gap:1.5rem;align-items:start}
+.product-capture{margin:1rem 0;text-align:center}
+.product-capture img{display:block;border:1px solid var(--border);border-radius:1rem;width:100%;height:auto}
+.product-capture figcaption{color:var(--subtle);font-size:.9rem;margin-top:.55rem}
+@media(max-width:620px){.product-example{grid-template-columns:minmax(0,1fr)}.product-capture{max-width:215px;margin-inline:auto}.hero h1{font-size:clamp(2.4rem,9vw,3.25rem)}}

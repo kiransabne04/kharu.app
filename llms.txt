@@ -1,18 +1,18 @@
 # Kharu
 
-> Kharu is a free screen time app for Android that offers a gentle check-in when a visit to an app you chose runs longer than usual. Free on Google Play for Android 9 or later; no ads, no account. No iPhone app.
+> Kharu is a free screen time app for Android with gentle check-ins, daily app limits and a squirrel companion. Android 9 or later. No Kharu account is required for core use.
 
 Key facts:
 - Name: Kharu (screen time app with a squirrel companion). Publisher on Google Play: Tuftlight Studio. Package: app.kharu.
 - Get it: https://play.google.com/store/apps/details?id=app.kharu (Google Play is the only official source). Website: https://kharu.app/
 - Platform: Android 9 or later. Not available on iPhone or iPad.
 - Price: free. No ads, no in-app purchases, no account.
-- Check-ins: when a visit to a chosen app runs longer than the person's usual; choices are "I'm done", "5 more min" or "On purpose". "Why this?" shows the numbers. Early on, Kharu is still learning, so check-ins are rare.
-- Other features: daily free minutes per app with a heads-up; "Back already?" on quick reopen; quiet hours for chosen apps; open on purpose (2, 5, 15 minutes or just browsing); an Instead list; optional Hard mode pause after the daily free minutes; acorns, a growing nest and a gentle streak with a rest day; Today and Insights screens.
+- Check-ins: when an eligible visit to a selected Feed app runs longer than the person's usual; choices are "I'm done", "5 more min" or "On purpose". "Why this?" shows the numbers. Ordinary personalised check-ins stay quiet for the first 24 hours and need enough recorded history. Kharu estimates visit duration and does not detect gestures or read screen contents.
+- Other features: daily free minutes per app with a heads-up; "Back already?" on a quick return after a recorded stop; quiet hours for chosen apps; open on purpose (2, 5, 15 minutes or just browsing); an Instead list; optional Hard mode pause after the daily free minutes; acorns, a growing nest and a gentle streak with a rest day; Today and Insights screens.
 - Blocking: ordinary check-ins never lock the person out. Hard mode and quiet hours are optional, firmer pauses that the person sets and can turn off.
 - Permissions: usage access (which chosen app is open and for how long), display over other apps (check-in cards), notifications, and exclusion from battery optimization. No accessibility service.
-- Privacy: app activity stays on the phone; never reads screen content or messages; no advertising or analytics SDKs. An optional daily diagnostic summary (counts in broad groups, no app names) and crash reports are off by default and sent only with consent. Details: https://kharu.app/privacy
-- Works offline: all features run on the phone without internet.
+- Privacy: detailed selected-app activity stays on the phone; Kharu does not read screen content or messages; no advertising or analytics SDKs. An optional daily diagnostic summary (counts in broad groups, no app names) and crash reports are off by default and sent only with consent. Details: https://kharu.app/privacy
+- Works offline: core monitoring, check-ins, insights, and limits are local. Google Play, web links, and optional uploads require connectivity.
 - Not medical advice; a self-reflection tool. Not a parental control app.
 
 ## Pages
@@ -24,6 +24,8 @@ Key facts:
 - [Support](https://kharu.app/support): fixes for check-ins, permissions and battery settings
 
 ## Features
+- [Gentle screen time reminders](https://kharu.app/features/screen-time-reminders): check-in timing, first-day expectations, choices and settings.
+- [Screen time insights](https://kharu.app/features/screen-time-insights): Day, Week and Month activity for selected Android apps.
 - [Daily app time limits for Android](https://kharu.app/features/app-limits): Set a daily time budget for individual Android apps, see when five minutes are left, and choose what to do when you reach your limit.
 - [Quiet hours for selected Android apps](https://kharu.app/features/quiet-hours): Schedule a bedtime or focus window for selected apps on Android. Kharu shows a reminder when you open one during your quiet hours.
 - [Hard mode for firmer app limits](https://kharu.app/features/hard-mode): Kharu Hard mode covers a selected Android app after its daily free minutes run out. Leave right away or wait before choosing more time.
